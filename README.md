@@ -78,7 +78,7 @@ Raw media and extracted features are not redistributed. Pretrained encoders keep
 
 ```bibtex
 @inproceedings{nayeem2027melp,
-  author    = {Nayeem, Md. and Shujon, Md. Shakhoyat Rahman and Mahim, Sheikh Md. Galib},
+  author    = {Md. Nayeem and Md. Shakhoyat Rahman Shujon and Sheikh Md. Galib Mahim},
   title     = {{MELP}: Multi-encoder fusion with linear projections for cross-lingual and gender-constrained face-voice association},
   booktitle = {Proc. ICASSP},
   year      = {2027}
