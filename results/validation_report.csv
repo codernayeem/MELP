@@ -1,0 +1,13 @@
+data,speech,track,eer,lists,pairs
+FLAG train,heard,gender,19.75,20,4000
+FLAG train,heard,no_gender,13.15,20,4000
+MAV-Celeb,heard,gender,14.05,20,4000
+MAV-Celeb,heard,no_gender,8.8,20,4000
+MAV-Celeb,unheard,gender,16.75,20,4000
+MAV-Celeb,unheard,no_gender,10.95,20,4000
+VoxBlink2,unheard,gender,12.6,20,4000
+VoxBlink2,unheard,no_gender,9.25,20,4000
+VoxCeleb2 dev,heard,gender,11.05,20,4000
+VoxCeleb2 dev,heard,no_gender,6.3500000000000005,20,4000
+VoxCeleb2 dev,unheard,gender,7.850000000000001,20,4000
+VoxCeleb2 dev,unheard,no_gender,5.300000000000001,20,4000

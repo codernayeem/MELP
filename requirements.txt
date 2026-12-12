@@ -1,0 +1,29 @@
+# Python 3.12; CUDA 12.8 wheels of torch (pip install --index-url https://download.pytorch.org/whl/cu128 torch torchaudio torchvision)
+torch==2.10.0
+torchaudio==2.10.0
+torchvision==0.25.0
+numpy==2.2.6
+pandas==3.0.6
+pyarrow==25.0.1
+PyYAML==6.0.3
+scipy==1.18.1
+pillow==12.3.0
+transformers==4.57.6
+timm==1.0.30
+huggingface-hub==0.36.2
+safetensors==0.8.0
+onnx==1.23.0
+onnx2torch==1.5.15
+onnxruntime-gpu==1.26.0
+insightface==0.7.3
+opencv-python-headless==5.0.0.93
+scikit-image==0.26.0
+facenet-pytorch==2.6.0
+speechbrain==1.1.1
+silero-vad==6.2.3
+soundfile==0.14.0
+av==18.1.0
+omegaconf==2.3.1
+yt-dlp==2026.8.19
+# MiVOLO code (face age / gender), installed without dependencies:
+#   pip install "git+https://github.com/WildChlamydia/MiVOLO.git@37475e3f8818b5f22448003feec3e64b01bfb188" --no-deps

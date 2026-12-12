@@ -1,0 +1,32 @@
+# The submitted system. Paths are relative to the repository root.
+seed: 0
+
+# frozen pretrained encoders (fvmatch.extract); each block is L2-normalised and scaled by 1/sqrt(k)
+face: [facenet, arcface_r100, farl_b16, clip_vith14, pe_core_l14, metaclip2_g14]
+voice: [wespeaker_r293, ecapa_sb, wespeaker_r34, aud24_l12, vb2_samr100ft, aud24_l6, aud24_l18, audemo_l6]
+
+model:
+  dim: 256        # shared embedding size
+  p_in: 0.7       # dropout on the tower input
+  tau: 0.05       # contrastive temperature
+  w_wg: 1.0       # weight of the same-gender-negatives contrastive term
+
+train:
+  batch: 512
+  steps: 4000     # horizon of the cosine learning-rate schedule
+  stop: 1000      # number of updates
+  lr: 0.001
+  wd: 0.0001
+  warmup: 200
+  hard_batches: 0.35   # fraction of batches built around one identity and its nearest same-gender identities
+  hard_ids: 64
+  # share of batch identities per group (uniform inside a group); groups without a share are not drawn directly
+  shares: {flag: 0.2, mavv1: 0.05, mavv2: 0.35, mavv3: 0, vox2dev: 0.4, vox2test: 0.05, voxblink2: 0.25, sa: 0.1, savb: 0.1}
+  # identities with South Asian speech by language labels (fvmatch.download.idsets) form their own groups
+  id_groups:
+    sa: resources/idsets/vox2dev_south_asian.txt
+    savb: resources/idsets/voxblink2_south_asian.txt
+
+score:
+  gender_agree: {w: {no_gender: 0.06, gender: 0.0}}
+  age_agree: {w: {no_gender: 0.01, gender: 0.0}}
